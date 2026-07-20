@@ -1,0 +1,41 @@
+<h2>Student Table</h2>
+
+
+<button (click)="add()">
+Add Student
+</button>
+
+
+<br><br>
+
+
+<table border="1">
+
+
+<tr>
+
+<th>Name</th>
+<th>Age</th>
+<th>Email</th>
+<th>City</th>
+
+</tr>
+
+
+
+<tr *ngFor="let item of students">
+
+
+<td>{{item.name}}</td>
+
+<td>{{item.age}}</td>
+
+<td>{{item.email}}</td>
+
+<td>{{item.city}}</td>
+
+
+</tr>
+
+
+</table>
